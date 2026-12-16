@@ -1,6 +1,6 @@
-<p align="center" style="font-size: 32px; border: none;">
+<h3>
   <a href="README_cn.md">中文</a> | <strong>English</strong>
-</p>
+</h3>
 
 # dsh-project-python
 
@@ -25,15 +25,19 @@ Expose a project's Python interpreter to DSH shell calls as DSH_PYTHON and shim 
 
 Requires DSH 0.3.x. The supported range is declared in `engines.dsh`; the plugin was verified against DSH 0.3.0-rc.2.
 
-Clone or download this repository. In DSH, open **Plugins**, choose **Add plugin**, and select the repository directory. Local installation links the directory, so keep it in place. The plugin has no dependencies and no build step.
+Install from npm. In DSH, open **Plugins**, choose **Add plugin**, enter `dsh-project-python`, and confirm. With the DSH CLI:
 
-With the DSH CLI installed, the checkout can also be installed from the directory that contains it:
+```sh
+dsh plugin --profile <profile> add dsh-project-python
+```
+
+To install a local checkout instead, clone or download this repository. In DSH, open **Plugins**, choose **Add plugin**, and select the repository directory. Local installation links the directory, so keep it in place. With the DSH CLI, the checkout can also be installed from the directory that contains it:
 
 ```sh
 dsh plugin --profile <profile> add ./dsh-project-python
 ```
 
-Use your active profile name in place of `<profile>`; for the Desktop app, fully quit DSH before running the command. Contributors can run `npm test` to execute the test suite.
+The plugin has no dependencies and no build step. Use your active profile name in place of `<profile>`; for the Desktop app, fully quit DSH before running the command. Contributors can run `npm test` to execute the test suite.
 
 ## Usage
 

@@ -1,6 +1,6 @@
-<p align="center" style="font-size: 32px; border: none;">
+<h3>
   <a href="README.md">English</a> | <strong>中文</strong>
-</p>
+</h3>
 
 # dsh-project-python
 
@@ -25,15 +25,19 @@
 
 要求 DSH 0.3.x；支持的版本范围写在 `engines.dsh` 中，已按 DSH 0.3.0-rc.2 验证。
 
-克隆或下载本仓库。在 DSH 中打开 **Plugins**，选择 **Add plugin**，再选中本仓库目录。本地安装会链接该目录，请保留目录位置。插件没有依赖，也不需要构建。
+从 npm 安装：在 DSH 中打开 **Plugins**，选择 **Add plugin**，输入 `dsh-project-python` 并确认。使用 DSH CLI 时：
 
-已安装 DSH CLI 时，也可以在包含本仓库的目录中执行：
+```sh
+dsh plugin --profile <profile> add dsh-project-python
+```
+
+如需从本地目录安装，请克隆或下载本仓库。在 DSH 中打开 **Plugins**，选择 **Add plugin**，再选中本仓库目录。本地安装会链接该目录，请保留目录位置。已安装 DSH CLI 时，也可以在包含本仓库的目录中执行：
 
 ```sh
 dsh plugin --profile <profile> add ./dsh-project-python
 ```
 
-将 `<profile>` 替换为当前 profile 名称；使用 Desktop 时请先退出 DSH 再执行。贡献者可运行 `npm test` 执行测试。
+插件没有依赖，也不需要构建。将 `<profile>` 替换为当前 profile 名称；使用 Desktop 时请先退出 DSH 再执行。贡献者可运行 `npm test` 执行测试。
 
 ## 用法
 

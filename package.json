@@ -14,13 +14,12 @@
     "url": "https://github.com/yinlb3/dsh-project-python/issues"
   },
   "keywords": [
-    "dsh",
     "deepseek-harness",
-    "plugin",
-    "python",
-    "interpreter",
-    "venv",
-    "path"
+    "dsh",
+    "dsh-plugin",
+    "npm",
+    "python-interpreter",
+    "venv"
   ],
   "scripts": {
     "test": "node --test"

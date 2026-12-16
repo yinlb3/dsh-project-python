@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Project Python interpreter",
+    "description": "Exposes the project Python interpreter (.vscode/settings.json, a project .venv, or configured fallbacks) to model shell calls as DSH_PYTHON, uses an in-process PATH shim so python and pip resolve to it inside DSH, and dynamically shims Python console tools from the selected environment (for example ipython). No system PATH, cmd, or PowerShell configuration is changed."
+  }
+}

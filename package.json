@@ -1,0 +1,50 @@
+{
+  "name": "dsh-project-python",
+  "version": "0.4.0",
+  "description": "Expose the project's Python interpreter to DSH shell calls as DSH_PYTHON, with per-environment PATH shims for python, pip, and Python console tools.",
+  "type": "module",
+  "license": "MIT",
+  "author": "yinlb (yinlb3@foxmail.com)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yinlb3/dsh-project-python.git"
+  },
+  "homepage": "https://github.com/yinlb3/dsh-project-python#readme",
+  "bugs": {
+    "url": "https://github.com/yinlb3/dsh-project-python/issues"
+  },
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "python",
+    "interpreter",
+    "venv",
+    "path"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README_cn.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  }
+}

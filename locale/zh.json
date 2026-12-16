@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "项目 Python 解释器",
+    "description": "把当前项目的 Python 解释器（读取 .vscode/settings.json、项目 .venv 或配置的备用解释器）注入模型 shell 调用的 DSH_PYTHON，并在 DSH 进程内通过 PATH shim 让 python/pip 自动解析到该解释器，同时为所选环境里的 Python 控制台工具（如 ipython）生成随环境切换的 shim。不修改系统 PATH、cmd 或 PowerShell 配置。"
+  }
+}

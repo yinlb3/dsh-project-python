@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "项目 Python 解释器",
-    "description": "把当前项目的 Python 解释器（读取 .vscode/settings.json、项目 .venv 或配置的备用解释器）注入模型 shell 调用的 DSH_PYTHON，并在 DSH 进程内通过 PATH shim 让 python/pip 自动解析到该解释器，同时为所选环境里的 Python 控制台工具（如 ipython）生成随环境切换的 shim。不修改系统 PATH、cmd 或 PowerShell 配置。"
+    "description": "把当前项目的 Python 解释器（来自 .vscode/settings.json、项目 .venv/venv/.env 或配置的备用路径）注入 shell 调用为 DSH_PYTHON，并在 DSH 进程 PATH 前置 shim 目录，使 python、python3、pip、pip3 及所选环境的控制台工具解析到该解释器。可在 插件 → 项目 Python 解释器 → 设置 中修改并保存生效。插件只读取本地配置文件并检查解释器文件是否存在，不执行 Python 本身，也不向外部发送任何数据。停用或卸载后会将 shim 目录从 DSH 进程 PATH 移除，并注销 DSH_PYTHON 环境变量与提示词引导。"
   }
 }

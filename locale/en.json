@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Project Python interpreter",
-    "description": "Exposes the project Python interpreter (.vscode/settings.json, a project .venv, or configured fallbacks) to model shell calls as DSH_PYTHON, uses an in-process PATH shim so python and pip resolve to it inside DSH, and dynamically shims Python console tools from the selected environment (for example ipython). No system PATH, cmd, or PowerShell configuration is changed."
+    "description": "Exposes the project's Python interpreter (from .vscode/settings.json, a project .venv/venv/.env, or configured fallbacks) to shell calls as DSH_PYTHON and prepends an in-process PATH shim so python, python3, pip, and pip3 and environment console tools resolve to it. Configure it under Plugins > Project Python interpreter > Settings and save to apply. It only reads local config files and checks interpreter paths on disk, never runs Python itself, and sends no data anywhere. Disabling or uninstalling it removes the shim directory from the DSH process PATH and unregisters DSH_PYTHON and its prompt guidance."
   }
 }

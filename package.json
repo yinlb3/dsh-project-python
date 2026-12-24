@@ -1,10 +1,13 @@
 {
   "name": "dsh-project-python",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Expose the project's Python interpreter to DSH shell calls as DSH_PYTHON, with per-environment PATH shims for python, pip, and Python console tools.",
   "type": "module",
   "license": "MIT",
-  "author": "yinlb (yinlb3@foxmail.com)",
+  "author": {
+    "name": "yinlb",
+    "email": "yinlb3@foxmail.com"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/yinlb3/dsh-project-python.git"
@@ -12,6 +15,9 @@
   "homepage": "https://github.com/yinlb3/dsh-project-python#readme",
   "bugs": {
     "url": "https://github.com/yinlb3/dsh-project-python/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "keywords": [
     "deepseek-harness",
@@ -22,15 +28,18 @@
     "venv"
   ],
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "prepublishOnly": "npm test"
   },
   "exports": {
-    ".": "./index.js",
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
     "./locale/*.json": "./locale/*.json",
-    "./icon": "./icon.svg"
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
   },
   "files": [
-    "index.js",
+    "src",
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
@@ -41,9 +50,17 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-locale"
+      ]
     }
   },
-  "engines": {
-    "dsh": "^0.3.0-rc.2"
+  "dependencies": {
+    "@deepseek-ai/schemastery": "~3.20.2-alpha.3"
   }
 }
